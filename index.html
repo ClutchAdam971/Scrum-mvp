@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Gestion des tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>TaskFlow</h1>
+        <p>Organise tes tâches, avance sereinement.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="task-form">
+            <h2>Ajouter une tâche</h2>
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Que dois-tu faire ?"
+                    required
+                >
+                <button type="submit">Ajouter</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+            <h2>Mes tâches <span id="task-count">0</span></h2>
+            <ul id="task-list"></ul>
+            <p id="empty-message">Aucune tâche pour le moment.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
